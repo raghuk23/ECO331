@@ -11,8 +11,9 @@ conda/
 dl/
 
 # Data (comment this if you want CSVs tracked)
-# data/*.csv
+ data/*.csv
 
 # OS
 .DS_Store
 Thumbs.db
+
